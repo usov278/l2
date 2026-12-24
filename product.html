@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Карточка товара | С грядки</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="shop.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">✦</span> С грядки</a>
+      <form class="search" action="catalog.html" method="get" role="search">
+        <label class="sr" for="search">Поиск по каталогу</label>
+        <input id="search" name="q" type="search" placeholder="Найти продукт" maxlength="80" required>
+        <button type="submit">Найти</button>
+      </form>
+      <a class="cart-link" href="cart.html">Корзина <span id="cart-count">0</span></a>
+    </div>
+    <nav class="wrap main-nav" aria-label="Разделы магазина">
+      <ul><li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="catalog.html?group=produce">Овощи и фрукты</a></li>
+            <li><a href="catalog.html?group=dairy">Молоко и яйца</a></li>
+            <li><a href="catalog.html?group=pantry">Бакалея</a></li></ul>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="page-band">
+      <div class="wrap title-row">
+        <h1>Карточка товара</h1>
+        <nav aria-label="Хлебные крошки"><ol><li><a href="index.html">Главная</a></li><li><a href="catalog.html">Каталог</a></li><li aria-current="page">Карточка товара</li></ol></nav>
+      </div>
+    </div>
+    <div id="product"></div>
+    <section class="wrap block" aria-labelledby="related-title">
+      <h2 id="related-title">Также в каталоге</h2>
+      <div class="products products-home" id="related"></div>
+    </section>
+  </main>
+  <footer>
+    <section class="footer-band">
+      <div class="wrap footer-grid">
+        <div><h2>Продукты на каждый день</h2><p>Овощи, фрукты, выпечка и всё для домашней кухни.</p></div>
+        <div><h2>О магазине</h2><p>Учебная работа Усова Алексея, ИВТ-2.</p></div>
+      </div>
+    </section>
+    <div class="wrap copyright"><small>С грядки</small><a href="catalog.html">Перейти в каталог</a></div>
+  </footer>
+  <noscript><div class="wrap notice">Для загрузки каталога и работы корзины включите JavaScript.</div></noscript>
+</body>
+</html>

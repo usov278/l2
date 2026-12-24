@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Оформление заказа | С грядки</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="shop.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">✦</span> С грядки</a>
+      <form class="search" action="catalog.html" method="get" role="search">
+        <label class="sr" for="search">Поиск по каталогу</label>
+        <input id="search" name="q" type="search" placeholder="Найти продукт" maxlength="80" required>
+        <button type="submit">Найти</button>
+      </form>
+      <a class="cart-link" href="cart.html">Корзина <span id="cart-count">0</span></a>
+    </div>
+    <nav class="wrap main-nav" aria-label="Разделы магазина">
+      <ul><li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="catalog.html?group=produce">Овощи и фрукты</a></li>
+            <li><a href="catalog.html?group=dairy">Молоко и яйца</a></li>
+            <li><a href="catalog.html?group=pantry">Бакалея</a></li></ul>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="page-band">
+      <div class="wrap title-row">
+        <h1>Оформление заказа</h1>
+        <nav aria-label="Хлебные крошки"><ol><li><a href="index.html">Главная</a></li><li><a href="cart.html">Корзина</a></li><li aria-current="page">Оформление заказа</li></ol></nav>
+      </div>
+    </div>
+    <div class="wrap block checkout">
+      <p class="notice" id="checkout-empty" hidden>Корзина пуста. <a href="catalog.html">Перейти в каталог</a>.</p>
+      <form id="checkout" hidden>
+        <p class="notice">Это учебный магазин. Оформление сохраняет заказ на устройстве. Оплата и передача данных отсутствуют.</p>
+        <fieldset>
+          <legend>1. Контактные данные</legend>
+          <div class="form-grid">
+            <div><label for="customer">Имя и фамилия</label><input type="text" id="customer" name="customer" autocomplete="name" required minlength="2" maxlength="100" pattern=".*\S.*"></div>
+            <div><label for="email">Электронная почта</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="254"></div>
+            <div><label for="phone">Телефон</label><input id="phone" name="phone" type="tel" autocomplete="tel" required pattern="\+?[0-9 ]{10,16}" placeholder="+7 999 123 45 67"></div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>2. Способ получения</legend>
+          <div class="choices">
+            <label><input type="radio" name="delivery" value="courier" required> Курьером</label>
+            <label><input type="radio" name="delivery" value="pickup" required> Самовывоз</label>
+          </div>
+          <div class="form-grid" id="address-fields">
+            <div><label for="city">Город</label><input type="text" id="city" name="city" autocomplete="address-level2" minlength="2" maxlength="80" pattern=".*\S.*"></div>
+            <div><label for="address">Улица, дом и квартира</label><input type="text" id="address" name="address" autocomplete="address-line1" minlength="5" maxlength="160" pattern=".*\S.*"></div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>3. Оплата</legend>
+          <label class="choices"><input type="radio" name="payment" value="receipt" required checked> При получении</label>
+        </fieldset>
+        <fieldset>
+          <legend>4. Проверка заказа</legend>
+          <div id="review"></div>
+          <button type="submit" class="button">Подтвердить заказ</button>
+        </fieldset>
+      </form>
+      <section id="confirmation" class="notice" aria-live="polite" tabindex="-1" hidden>
+        <h2>Заказ оформлен</h2><p id="confirmation-text"></p><a href="catalog.html">Вернуться в каталог</a>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <section class="footer-band">
+      <div class="wrap footer-grid">
+        <div><h2>Продукты на каждый день</h2><p>Овощи, фрукты, выпечка и всё для домашней кухни.</p></div>
+        <div><h2>О магазине</h2><p>Учебная работа Усова Алексея, ИВТ-2.</p></div>
+      </div>
+    </section>
+    <div class="wrap copyright"><small>С грядки</small><a href="catalog.html">Перейти в каталог</a></div>
+  </footer>
+  <noscript><div class="wrap notice">Для загрузки каталога и работы корзины включите JavaScript.</div></noscript>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Главная | С грядки</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="shop.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">✦</span> С грядки</a>
+      <form class="search" action="catalog.html" method="get" role="search">
+        <label class="sr" for="search">Поиск по каталогу</label>
+        <input id="search" name="q" type="search" placeholder="Найти продукт" maxlength="80" required>
+        <button type="submit">Найти</button>
+      </form>
+      <a class="cart-link" href="cart.html">Корзина <span id="cart-count">0</span></a>
+    </div>
+    <nav class="wrap main-nav" aria-label="Разделы магазина">
+      <ul><li><a href="index.html" aria-current="page">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="catalog.html?group=produce">Овощи и фрукты</a></li>
+            <li><a href="catalog.html?group=dairy">Молоко и яйца</a></li>
+            <li><a href="catalog.html?group=pantry">Бакалея</a></li></ul>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div><h1>С грядки<br>на ваш стол</h1><p>Свежие продукты для завтрака, ужина и всего между ними.</p><a class="button" href="catalog.html">Открыть каталог <span aria-hidden="true">→</span></a></div>
+        <div class="hero-photo food-photo food-tomatoes" role="img" aria-label="Спелые помидоры на ветке"></div>
+      </div>
+    </section>
+    <div class="wrap">
+      <section class="block" aria-labelledby="categories-title">
+        <h2 id="categories-title">Категории</h2>
+        <div class="categories">
+          <a class="category category-large" href="catalog.html?group=produce"><span class="food-photo food-apples" aria-hidden="true"></span><strong>Овощи и фрукты</strong></a>
+          <a class="category" href="catalog.html?group=dairy"><span class="food-photo food-milk" aria-hidden="true"></span><strong>Молоко и яйца</strong></a>
+          <a class="category category-large" href="catalog.html?group=pantry"><span class="food-photo food-pasta" aria-hidden="true"></span><strong>Бакалея</strong></a>
+          <a class="category" href="catalog.html?group=bakery"><span class="food-photo food-bread" aria-hidden="true"></span><strong>Хлеб и выпечка</strong></a>
+        </div>
+      </section>
+      <section class="block" aria-labelledby="popular-title">
+        <h2 id="popular-title">Популярные продукты</h2>
+        <div class="products products-home" id="popular"></div>
+        <p class="center"><a class="button button-outline" href="catalog.html">Все продукты</a></p>
+      </section>
+      <section class="benefits" aria-label="Условия магазина">
+        <article><span aria-hidden="true">✦</span><h3>Доставка</h3><p>Стоимость видна до оформления заказа.</p></article>
+        <article><span aria-hidden="true">✦</span><h3>Самовывоз</h3><p>Можно забрать заказ самостоятельно.</p></article>
+        <article><span aria-hidden="true">✦</span><h3>Удобная фасовка</h3><p>Вес и объём указаны в карточке товара.</p></article>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <section class="footer-band">
+      <div class="wrap footer-grid">
+        <div><h2>Продукты на каждый день</h2><p>Овощи, фрукты, выпечка и всё для домашней кухни.</p></div>
+        <div><h2>О магазине</h2><p>Учебная работа Усова Алексея, ИВТ-2.</p></div>
+      </div>
+    </section>
+    <div class="wrap copyright"><small>С грядки</small><a href="catalog.html">Перейти в каталог</a></div>
+  </footer>
+  <noscript><div class="wrap notice">Для загрузки каталога и работы корзины включите JavaScript.</div></noscript>
+</body>
+</html>

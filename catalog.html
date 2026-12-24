@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог | С грядки</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="shop.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">✦</span> С грядки</a>
+      <form class="search" action="catalog.html" method="get" role="search">
+        <label class="sr" for="search">Поиск по каталогу</label>
+        <input id="search" name="q" type="search" placeholder="Найти продукт" maxlength="80" required>
+        <button type="submit">Найти</button>
+      </form>
+      <a class="cart-link" href="cart.html">Корзина <span id="cart-count">0</span></a>
+    </div>
+    <nav class="wrap main-nav" aria-label="Разделы магазина">
+      <ul><li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html" aria-current="page">Каталог</a></li>
+            <li><a href="catalog.html?group=produce">Овощи и фрукты</a></li>
+            <li><a href="catalog.html?group=dairy">Молоко и яйца</a></li>
+            <li><a href="catalog.html?group=pantry">Бакалея</a></li></ul>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="page-band">
+      <div class="wrap title-row">
+        <h1>Каталог</h1>
+        <nav aria-label="Хлебные крошки"><ol><li><a href="index.html">Главная</a></li><li aria-current="page">Каталог</li></ol></nav>
+      </div>
+    </div>
+    <div class="wrap block catalog">
+      <aside class="filters">
+        <form id="filters" action="catalog.html" method="get">
+          <h2>Фильтры</h2>
+          <input type="hidden" name="q" id="filter-query">
+          <label for="group">Категория</label>
+          <select name="group" id="group">
+            <option value="">Все категории</option><option value="produce">Овощи, фрукты и ягоды</option><option value="dairy">Молоко и яйца</option><option value="bakery">Хлеб и выпечка</option><option value="pantry">Бакалея</option>
+          </select>
+          <label for="price">Цена до, ₽</label>
+          <input id="price" name="max" type="number" min="1" max="10000" step="1" placeholder="Любая цена">
+          <label for="sort">Сортировка</label>
+          <select id="sort" name="sort">
+            <option value="">По умолчанию</option><option value="cheaper">Сначала дешевле</option><option value="pricier">Сначала дороже</option><option value="name">По названию</option>
+          </select>
+          <button type="submit" class="button">Применить</button>
+          <a href="catalog.html">Сбросить</a>
+        </form>
+      </aside>
+      <section aria-labelledby="results-title">
+        <div class="results-bar"><h2 id="results-title">Продукты</h2><output id="result-count"></output></div>
+        <div class="products products-catalog" id="catalog"></div>
+      </section>
+    </div>
+    <div class="wrap">      <section class="benefits" aria-label="Условия магазина">
+        <article><span aria-hidden="true">✦</span><h3>Доставка</h3><p>Стоимость видна до оформления заказа.</p></article>
+        <article><span aria-hidden="true">✦</span><h3>Самовывоз</h3><p>Можно забрать заказ самостоятельно.</p></article>
+        <article><span aria-hidden="true">✦</span><h3>Удобная фасовка</h3><p>Вес и объём указаны в карточке товара.</p></article>
+      </section></div>
+  </main>
+  <footer>
+    <section class="footer-band">
+      <div class="wrap footer-grid">
+        <div><h2>Продукты на каждый день</h2><p>Овощи, фрукты, выпечка и всё для домашней кухни.</p></div>
+        <div><h2>О магазине</h2><p>Учебная работа Усова Алексея, ИВТ-2.</p></div>
+      </div>
+    </section>
+    <div class="wrap copyright"><small>С грядки</small><a href="catalog.html">Перейти в каталог</a></div>
+  </footer>
+  <noscript><div class="wrap notice">Для загрузки каталога и работы корзины включите JavaScript.</div></noscript>
+</body>
+</html>

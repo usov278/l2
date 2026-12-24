@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Корзина | С грядки</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="shop.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">✦</span> С грядки</a>
+      <form class="search" action="catalog.html" method="get" role="search">
+        <label class="sr" for="search">Поиск по каталогу</label>
+        <input id="search" name="q" type="search" placeholder="Найти продукт" maxlength="80" required>
+        <button type="submit">Найти</button>
+      </form>
+      <a class="cart-link" href="cart.html">Корзина <span id="cart-count">0</span></a>
+    </div>
+    <nav class="wrap main-nav" aria-label="Разделы магазина">
+      <ul><li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="catalog.html?group=produce">Овощи и фрукты</a></li>
+            <li><a href="catalog.html?group=dairy">Молоко и яйца</a></li>
+            <li><a href="catalog.html?group=pantry">Бакалея</a></li></ul>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="page-band">
+      <div class="wrap title-row">
+        <h1>Корзина</h1>
+        <nav aria-label="Хлебные крошки"><ol><li><a href="index.html">Главная</a></li><li aria-current="page">Корзина</li></ol></nav>
+      </div>
+    </div>
+    <section class="wrap block" aria-label="Товары в корзине">
+      <div id="cart-content"></div>
+      <div id="cart-options" hidden>
+        <div class="cart-actions">
+          <button type="button" class="button button-outline" id="clear-cart">Очистить корзину</button>
+          <a href="catalog.html">Продолжить покупки</a>
+        </div>
+        <div class="cart-bottom">
+          <section>
+            <h2>Получение заказа</h2>
+            <label for="delivery-choice">Способ получения</label>
+            <select id="delivery-choice" name="method"><option value="courier">Курьером</option><option value="pickup">Самовывоз</option></select>
+            <p class="subtle">Курьер — 249 ₽. Самовывоз — бесплатно.</p>
+          </section>
+          <form id="coupon">
+            <h2>Промокод</h2>
+            <p class="subtle">Код MARKET10 даёт скидку 10% на продукты.</p>
+            <label class="sr" for="promo">Промокод</label>
+            <input type="text" id="promo" name="promo" required minlength="3" maxlength="20" placeholder="Введите код">
+            <button type="submit" class="button button-outline">Применить</button>
+            <output id="coupon-status" aria-live="polite"></output>
+          </form>
+          <aside class="totals" aria-label="Стоимость заказа" id="cart-totals"></aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <section class="footer-band">
+      <div class="wrap footer-grid">
+        <div><h2>Продукты на каждый день</h2><p>Овощи, фрукты, выпечка и всё для домашней кухни.</p></div>
+        <div><h2>О магазине</h2><p>Учебная работа Усова Алексея, ИВТ-2.</p></div>
+      </div>
+    </section>
+    <div class="wrap copyright"><small>С грядки</small><a href="catalog.html">Перейти в каталог</a></div>
+  </footer>
+  <noscript><div class="wrap notice">Для загрузки каталога и работы корзины включите JavaScript.</div></noscript>
+</body>
+</html>
